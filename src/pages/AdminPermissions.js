@@ -6,8 +6,8 @@ export default function AdminPermissions() {
 
   const permissionsList = [
     { label: 'Login as Manager', path: '/Manager' },
-    { label: 'Login as Employee', path: '/Home' },
-    { label: 'View All Employees', path: '/emdployees' },
+    { label: 'Login as Employee', path: '/Employee' },
+    { label: 'View All Employees', path: '/addemployee' },
     { label: 'Manage Employees', path: '/manage-employees' },
     { label: 'Announcements', path: '/announcements' },
     { label: 'Financial Access', path: '/finance' },
